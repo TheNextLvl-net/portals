@@ -46,7 +46,7 @@ dependencies {
     compileOnly("net.thenextlvl:worlds:4.5.0")
 
     implementation("net.thenextlvl.core:files:4.0.0-pre1")
-    implementation("net.thenextlvl.version-checker:modrinth-paper:1.0.1")
+    implementation("net.thenextlvl.version-checker:modrinth-paper:1.0.2")
     implementation("net.thenextlvl:i18n:1.2.0")
     implementation("net.thenextlvl:nbt:4.3.6")
 
