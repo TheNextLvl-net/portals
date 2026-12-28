@@ -41,7 +41,7 @@ dependencies {
         exclude("com.google.guava", "guava")
     }
 
-    compileOnly("net.thenextlvl:service-io:3.0.0-pre11")
+    compileOnly("net.thenextlvl:service-io:3.0.0-rc.1")
     compileOnly("net.thenextlvl:vault-api:1.7.1")
     compileOnly("net.thenextlvl:worlds:4.5.0")
 
